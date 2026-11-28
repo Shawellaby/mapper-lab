@@ -1,9 +1,23 @@
-﻿namespace mapper_lab;
+﻿using mapper_lab.DTOs;
+using mapper_lab.Models;
+
+namespace mapper_lab;
 
 class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        var employee = new Employee
+        {
+            Id = 1,
+            FirstName = "John",
+            LastName = "Doe",
+            DateOfBirth = new DateOnly(1990, 1, 1),
+            Department = "IT"
+        };
+
+        var employeeDto = employee.ToDto();
+
+        Console.WriteLine(employeeDto);
     }
 }
