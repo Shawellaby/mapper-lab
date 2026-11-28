@@ -19,5 +19,16 @@ class Program
         var employeeDto = employee.ToDto();
 
         Console.WriteLine(employeeDto);
+
+        var benefit = new Benefit
+        {
+            Id = 1,
+            Name = "Health Insurance",
+            Description = "Coverage for medical expenses"
+        };
+
+        var benefitDto = benefit.ToDto();
+
+        Console.WriteLine(benefitDto);
     }
 }
